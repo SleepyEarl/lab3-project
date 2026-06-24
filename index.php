@@ -218,12 +218,12 @@ $pct_out = $total_p > 0 ? ((int)$stats['out_stock_count'] / $total_p) * 100 : 0;
         }
 
         th {
-            background-color: #FAFAFA;
+            background-color: #111827;
             padding: 16px 24px;
             text-align: left;
             font-size: 12px;
             text-transform: uppercase;
-            color: #4B5563;
+            color: #ffffff;
         }
 
         td {
